@@ -119,6 +119,8 @@ Next.js · React · TypeScript · PostgreSQL · Drizzle · OpenNext · Cloudflar
 [**🌐 Live Demo**](https://circuit-marketplace.raghda191987.workers.dev/)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### Asateer Khadraa — Creative Agency
@@ -139,6 +141,7 @@ React · TypeScript · Vite · Tailwind CSS · Supabase · TanStack Query · Fra
 [**🌐 Live Demo**](https://asateer-khadraa.vercel.app/)
 
 </td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 
