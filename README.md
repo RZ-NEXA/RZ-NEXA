@@ -79,7 +79,7 @@ Next.js · React · TypeScript · PostgreSQL · Drizzle ORM · Tailwind CSS · C
 
 <table>
 <tr>
-<td width="33.33%" valign="top">
+<td width="50%" valign="top">
 
 ### SHOAA — Medical Imaging
 
@@ -99,7 +99,7 @@ Next.js · React · TypeScript · PostgreSQL · Drizzle · TanStack Query · Clo
 [**🌐 Live Demo**](https://shoaa.shoaa717.workers.dev/)
 
 </td>
-<td width="33.33%" valign="top">
+<td width="50%" valign="top">
 
 ### Circuit Market — Electronics
 
@@ -119,7 +119,7 @@ Next.js · React · TypeScript · PostgreSQL · Drizzle · OpenNext · Cloudflar
 [**🌐 Live Demo**](https://circuit-marketplace.raghda191987.workers.dev/)
 
 </td>
-<td width="33.33%" valign="top">
+<td width="50%" valign="top">
 
 ### Asateer Khadraa — Creative Agency
 
