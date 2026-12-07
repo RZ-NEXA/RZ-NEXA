@@ -37,6 +37,8 @@ Explore selected digital products and websites built by RZ NEXA.
 
 ### 1. DalilTall — Local Business & Services Directory
 
+![DalilTall website screenshot](assets/projects/daliltall.webp)
+
 A location-focused directory for El-Tel El-Kebir that brings local activities, services, offers, news, and useful information together in one place. Visitors can search for an activity or place and discover relevant information.
 
 **Key Features**
@@ -58,6 +60,8 @@ A location-focused directory for El-Tel El-Kebir that brings local activities, s
 ---
 
 ### 2. SHOAA — Medical Imaging Platform
+
+![SHOAA medical imaging platform screenshot](assets/projects/shoaa.webp)
 
 SHOAA brings radiology centers together to help people find imaging examinations, compare available options, and access medical imaging services online. The supplied homepage notes that the displayed center information is demo data.
 
@@ -82,6 +86,8 @@ SHOAA brings radiology centers together to help people find imaging examinations
 
 ### 3. Circuit Market — Electronics Marketplace
 
+![Circuit Market website screenshot](assets/projects/circuit-marketplace.webp)
+
 Circuit Market is an electronics marketplace that helps visitors discover products, browse categories, explore storefronts, and find offers from sellers.
 
 **Key Features**
@@ -104,6 +110,8 @@ Circuit Market is an electronics marketplace that helps visitors discover produc
 ---
 
 ### 4. Asateer Khadraa — Print & Advertising Website
+
+![Asateer Khadraa website screenshot](assets/projects/asateer-khadraa.webp)
 
 A digital presence for Asateer Green Print & Advertising, presenting its creative and production services across Saudi Arabia. The homepage highlights visual identity, luxury printing, sign manufacturing, and outdoor signage.
 
