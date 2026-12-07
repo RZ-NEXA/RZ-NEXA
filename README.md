@@ -29,6 +29,17 @@ RZ NEXA transforms ideas into reliable digital solutions through modern technolo
 - **AI & Automation** — intelligent workflows and process automation.
 - **Cloud Solutions** — deployment and scalable digital foundations.
 
+## Selected Projects
+
+A selection of projects built by RZ NEXA. Explore each live experience:
+
+| Project | Overview | Live Demo |
+|---|---|---|
+| **DalilTall** | A live web project by RZ NEXA. | [Visit Website](https://www.daliltall.com/) |
+| **SHOAA — شعاع** | Medical Imaging Marketplace — a digital platform concept connecting patients, doctors, and radiology centers. | [Visit Website](https://shoaa.shoaa717.workers.dev/) |
+| **Circuit Marketplace** | A live marketplace project by RZ NEXA. | [Visit Website](https://circuit-marketplace.raghda191987.workers.dev/) |
+| **Asateer Khadraa** | A live web project by RZ NEXA. | [Visit Website](https://asateer-khadraa.vercel.app/) |
+
 ## Our Technology Stack
 
 <div align="center">
@@ -40,18 +51,6 @@ RZ NEXA transforms ideas into reliable digital solutions through modern technolo
 | Tailwind CSS | PostgreSQL | Cloud Platforms |
 
 </div>
-
-## Featured Project
-
-### SHOAA — شعاع
-**Medical Imaging Marketplace**
-
-A digital platform concept designed to connect patients, doctors, and radiology centers through a unified experience.
-
-- Radiology center discovery
-- Examination services and pricing
-- Booking and request management
-- Medical reports and imaging records
 
 ## Our Mission
 
