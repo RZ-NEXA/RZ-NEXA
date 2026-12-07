@@ -83,7 +83,7 @@ Next.js · React · TypeScript · PostgreSQL · Drizzle ORM · Tailwind CSS · C
 
 ### SHOAA — Medical Imaging Platform
 
-<img src="assets/projects/shoaa.webp" alt="SHOAA medical imaging platform screenshot" width="100%">
+<img src="assets/projects/shoaa.webp" alt="SHOAA medical imaging platform screenshot" width="100%" height="240">
 
 A unified platform for discovering radiology centers, comparing examination options, booking appointments, and accessing reports.
 
@@ -103,7 +103,7 @@ Next.js · React · TypeScript · PostgreSQL · Drizzle ORM · TanStack Query ·
 
 ### Circuit Market — Electronics Marketplace
 
-<img src="assets/projects/circuit-marketplace.webp" alt="Circuit Market website screenshot" width="100%">
+<img src="assets/projects/circuit-marketplace.webp" alt="Circuit Market website screenshot" width="100%" height="240">
 
 An electronics marketplace where customers can discover products, browse categories, explore storefronts, and find offers from sellers.
 
@@ -125,7 +125,7 @@ Next.js · React · TypeScript · PostgreSQL · Drizzle ORM · OpenNext · Cloud
 
 ### Asateer Khadraa — Print & Advertising
 
-<img src="assets/projects/asateer-khadraa.webp" alt="Asateer Khadraa website screenshot" width="100%">
+<img src="assets/projects/asateer-khadraa.webp" alt="Asateer Khadraa website screenshot" width="100%" height="240">
 
 A professional digital presence for a creative agency specializing in visual identity, premium printing, sign manufacturing, and outdoor advertising.
 
