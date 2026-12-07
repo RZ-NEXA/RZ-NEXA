@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Asateer Khadraa — RZ NEXA portfolio preview">
+<title>Asateer Khadraa — RZ NEXA</title>
+<defs>
+ <linearGradient id="tint" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06152d" stop-opacity=".18"/><stop offset=".52" stop-color="#087acb" stop-opacity=".13"/><stop offset="1" stop-color="#6628ba" stop-opacity=".28"/></linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#00d8ff"/><stop offset=".55" stop-color="#327bff"/><stop offset="1" stop-color="#a34cff"/></linearGradient>
+ <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset=".7" stop-color="#041126" stop-opacity="0"/><stop offset="1" stop-color="#041126" stop-opacity=".68"/></linearGradient>
+ <filter id="grade"><feColorMatrix type="saturate" values="1.08"/><feComponentTransfer><feFuncR type="linear" slope=".98"/><feFuncG type="linear" slope="1.02"/><feFuncB type="linear" slope="1.12" intercept=".015"/></feComponentTransfer></filter>
+ <clipPath id="clip"><rect width="1200" height="675" rx="28"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+ <image x="0" y="0" width="1200" height="675" preserveAspectRatio="xMidYMid slice" xlink:href="data:image/webp;base64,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
+0AQ2WAx4gYnSzyEAAA==
+" filter="url(#grade)"/>
+ <rect width="1200" height="675" fill="url(#tint)"/><rect width="1200" height="675" fill="url(#shade)"/>
+ <path d="M0 0H1200V10H0Z" fill="url(#edge)"/><path d="M0 665H1200V675H0Z" fill="url(#edge)" opacity=".9"/>
+ <rect x="26" y="26" width="1148" height="623" rx="20" fill="none" stroke="#d9eaff" stroke-opacity=".48" stroke-width="2"/>
+ <rect x="42" y="42" width="192" height="42" rx="21" fill="#06152d" fill-opacity=".82" stroke="#57baff" stroke-opacity=".72"/>
+ <text x="138" y="69" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" letter-spacing="2.5" fill="#f4f8ff">RZ NEXA</text>
+ <circle cx="1150" cy="63" r="7" fill="#00d8ff"/><circle cx="1171" cy="63" r="7" fill="#a34cff"/>
+</g></svg>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Circuit Market — RZ NEXA portfolio preview">
+<title>Circuit Market — RZ NEXA</title>
+<defs>
+ <linearGradient id="tint" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06152d" stop-opacity=".18"/><stop offset=".52" stop-color="#087acb" stop-opacity=".13"/><stop offset="1" stop-color="#6628ba" stop-opacity=".28"/></linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#00d8ff"/><stop offset=".55" stop-color="#327bff"/><stop offset="1" stop-color="#a34cff"/></linearGradient>
+ <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset=".7" stop-color="#041126" stop-opacity="0"/><stop offset="1" stop-color="#041126" stop-opacity=".68"/></linearGradient>
+ <filter id="grade"><feColorMatrix type="saturate" values="1.08"/><feComponentTransfer><feFuncR type="linear" slope=".98"/><feFuncG type="linear" slope="1.02"/><feFuncB type="linear" slope="1.12" intercept=".015"/></feComponentTransfer></filter>
+ <clipPath id="clip"><rect width="1200" height="675" rx="28"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+ <image x="0" y="0" width="1200" height="675" preserveAspectRatio="xMidYMid slice" xlink:href="data:image/webp;base64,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
+" filter="url(#grade)"/>
+ <rect width="1200" height="675" fill="url(#tint)"/><rect width="1200" height="675" fill="url(#shade)"/>
+ <path d="M0 0H1200V10H0Z" fill="url(#edge)"/><path d="M0 665H1200V675H0Z" fill="url(#edge)" opacity=".9"/>
+ <rect x="26" y="26" width="1148" height="623" rx="20" fill="none" stroke="#d9eaff" stroke-opacity=".48" stroke-width="2"/>
+ <rect x="42" y="42" width="192" height="42" rx="21" fill="#06152d" fill-opacity=".82" stroke="#57baff" stroke-opacity=".72"/>
+ <text x="138" y="69" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" letter-spacing="2.5" fill="#f4f8ff">RZ NEXA</text>
+ <circle cx="1150" cy="63" r="7" fill="#00d8ff"/><circle cx="1171" cy="63" r="7" fill="#a34cff"/>
+</g></svg>
