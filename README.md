@@ -79,69 +79,68 @@ Next.js · React · TypeScript · PostgreSQL · Drizzle ORM · Tailwind CSS · C
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33.33%" valign="top">
 
-### SHOAA — Medical Imaging Platform
+### SHOAA — Medical Imaging
 
-<img src="assets/projects/shoaa.webp" alt="SHOAA medical imaging platform screenshot" width="100%" height="240">
+<img src="assets/projects/shoaa.webp" alt="SHOAA medical imaging platform screenshot" width="100%" height="180">
 
-A unified platform for discovering radiology centers, comparing examination options, booking appointments, and accessing reports.
+A platform to find radiology centers, compare examinations, book appointments, and access reports.
 
 **Key Features**
-- Examination and center search
-- Area filters and center directory
-- Online booking experience
+- Center and examination search
+- Location-based discovery
+- Online appointment booking
 - Reports and imaging access
 
-**Technologies**  
-Next.js · React · TypeScript · PostgreSQL · Drizzle ORM · TanStack Query · Zod · Cloudflare
+**Tech Stack**  
+Next.js · React · TypeScript · PostgreSQL · Drizzle · TanStack Query · Cloudflare
 
 [**🌐 Live Demo**](https://shoaa.shoaa717.workers.dev/)
 
 </td>
-<td width="50%" valign="top">
+<td width="33.33%" valign="top">
 
-### Circuit Market — Electronics Marketplace
+### Circuit Market — Electronics
 
-<img src="assets/projects/circuit-marketplace.webp" alt="Circuit Market website screenshot" width="100%" height="240">
+<img src="assets/projects/circuit-marketplace.webp" alt="Circuit Market website screenshot" width="100%" height="180">
 
-An electronics marketplace where customers can discover products, browse categories, explore storefronts, and find offers from sellers.
+An electronics marketplace to discover products, browse categories, explore stores, and find seller offers.
 
 **Key Features**
 - Product and brand search
 - Electronics categories
-- Storefront and seller discovery
-- Featured listings and offers
+- Store and seller discovery
+- Featured products and offers
 
-**Technologies**  
-Next.js · React · TypeScript · PostgreSQL · Drizzle ORM · OpenNext · Cloudflare Workers · Vitest
+**Tech Stack**  
+Next.js · React · TypeScript · PostgreSQL · Drizzle · OpenNext · Cloudflare
 
 [**🌐 Live Demo**](https://circuit-marketplace.raghda191987.workers.dev/)
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="33.33%" valign="top">
 
-### Asateer Khadraa — Print & Advertising
+### Asateer Khadraa — Creative Agency
 
-<img src="assets/projects/asateer-khadraa.webp" alt="Asateer Khadraa website screenshot" width="100%" height="240">
+<img src="assets/projects/asateer-khadraa.webp" alt="Asateer Khadraa website screenshot" width="100%" height="180">
 
-A professional digital presence for a creative agency specializing in visual identity, premium printing, sign manufacturing, and outdoor advertising.
+A creative agency website showcasing branding, premium printing, signage, and outdoor advertising.
 
 **Key Features**
-- Company and service presentation
-- Branding and visual identity showcase
+- Company and service overview
+- Branding and identity showcase
 - Printing and signage services
 - Portfolio and quote requests
 
-**Technologies**  
-React · TypeScript · Vite · Tailwind CSS · Supabase · React Router · TanStack Query · Framer Motion · i18next
+**Tech Stack**  
+React · TypeScript · Vite · Tailwind CSS · Supabase · TanStack Query · Framer Motion
 
 [**🌐 Live Demo**](https://asateer-khadraa.vercel.app/)
 
 </td>
-<td width="50%" valign="top">
+</tr>
+</table>
 
 ## 🧰 Technology Stack
 
@@ -153,10 +152,6 @@ React · TypeScript · Vite · Tailwind CSS · Supabase · React Router · TanSt
 | Data & Validation | Drizzle ORM, Supabase, TanStack Query, Zod |
 | Deployment | Cloudflare Workers, OpenNext, Vercel |
 | Tools | Git, GitHub, Vitest |
-
-</td>
-</tr>
-</table>
 
 ---
 
