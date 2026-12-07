@@ -1,143 +1,177 @@
 <div align="center">
 
-<img src="assets/rz-nexa-cover.svg" alt="RZ NEXA — Technology Solutions" width="100%">
+<img src="assets/rz-nexa-cover.svg" alt="RZ NEXA — Build, Innovate, Grow" width="100%">
+
+<img src="assets/rz-nexa-logo.svg" alt="RZ NEXA logo" width="150">
 
 # RZ NEXA
-### TECHNOLOGY SOLUTIONS · SOFTWARE DEVELOPMENT
+### TECHNOLOGY SOLUTIONS
 
 **Your Vision. Our Technology.**  
-Building the Future, One Solution at a Time.
+*Build · Innovate · Grow*
 
-[GitHub](https://github.com/RZ-NEXA) · [LinkedIn](https://www.linkedin.com/in/rz-software-engineer-96bba1454/)
-
-**Innovate | Develop | Empower**
+[![GitHub](https://img.shields.io/badge/GitHub-RZ--NEXA-111827?style=for-the-badge&logo=github)](https://github.com/RZ-NEXA)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/rz-software-engineer-96bba1454/)
 
 </div>
 
 ---
 
-## About RZ NEXA
+<table>
+<tr>
+<td width="34%" valign="top">
 
-RZ NEXA transforms ideas into reliable digital solutions through modern technologies, thoughtful engineering, creative problem-solving, and a passion for innovation. We build digital experiences that help businesses and individuals move forward with confidence.
+## 🚀 About
 
-## What We Do
+RZ NEXA is a technology solutions brand focused on building modern digital experiences, scalable software, and innovative products.
 
-- **Web Development** — modern, responsive websites and web applications.
-- **Full-Stack Development** — end-to-end solutions across frontend and backend.
-- **Custom Software Solutions** — software tailored to real business workflows.
-- **Mobile Applications** — practical, user-focused mobile experiences.
-- **UI/UX Design** — clear, intuitive, and accessible interfaces.
-- **API Development** — integrations and application services.
-- **AI & Automation** — intelligent workflows and process automation.
-- **Cloud Solutions** — deployment and scalable digital foundations.
+We transform ideas into reliable digital solutions through creative engineering and smart technology.
 
-## Selected Projects
+**Focus Areas**
 
-Explore selected digital products and websites built by RZ NEXA.
+`technology-solutions`  
+`software-development`  
+`full-stack`  
+`web-development`  
+`nextjs` `react`  
+`digital-innovation`
 
-### 1. DalilTall — Local Business & Services Directory
+</td>
+<td width="33%" valign="top">
 
-![DalilTall website screenshot](assets/projects/daliltall.webp)
+## ⚡ What We Do
 
-A location-focused directory for El-Tel El-Kebir that brings local activities, services, offers, news, and useful information together in one place. Visitors can search for an activity or place and discover relevant information.
+- 💻 Web Development
+- 🧩 Full-Stack Development
+- 🛠️ Custom Software
+- 📱 Mobile Applications
+- 🎨 UI/UX Development
+- ☁️ Cloud & Deployment
+- 🤖 AI & Automation
+- 🔌 API Development & Integration
+
+</td>
+<td width="33%" valign="top">
+
+## ⭐ Featured Project
+
+### SHOAA — شعاع
+
+<img src="assets/projects/shoaa.webp" alt="SHOAA medical imaging platform screenshot" width="100%">
+
+**Medical Imaging Platform**
+
+A digital platform connecting patients, doctors, and radiology centers through a unified experience.
+
+[**View Project →**](https://shoaa.shoaa717.workers.dev/)
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🧩 Selected Projects
+
+A selection of digital products and platforms designed and developed by RZ NEXA.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 01 · DalilTall
+<img src="assets/projects/daliltall.webp" alt="DalilTall website screenshot" width="100%">
+
+**Local Business & Services Directory**
+
+A location-focused directory for El-Tel El-Kebir that brings local activities, services, offers, news, and useful information together in one place.
 
 **Key Features**
 - Search by activity or place name
 - Browse local activities and services
-- Add an activity to the directory
-- Dedicated sections for offers, news, and support
-- Location-oriented discovery experience
+- Submit a business or activity
+- Dedicated offers, news, and support sections
 
-**Technologies Used**
-- Next.js 16, React 19, TypeScript
-- PostgreSQL, Drizzle ORM, Neon Serverless
-- Upstash Redis
-- Tailwind CSS 4
-- OpenNext, Cloudflare Workers
+**Technologies Used**  
+Next.js · React · TypeScript · PostgreSQL · Drizzle ORM · Tailwind CSS · Cloudflare Workers
 
 [**Live Demo →**](https://www.daliltall.com/)
 
----
+</td>
+<td width="50%" valign="top">
 
-### 2. SHOAA — Medical Imaging Platform
+### 02 · SHOAA — شعاع
+<img src="assets/projects/shoaa.webp" alt="SHOAA medical imaging platform screenshot" width="100%">
 
-![SHOAA medical imaging platform screenshot](assets/projects/shoaa.webp)
+**Medical Imaging Platform**
 
-SHOAA brings radiology centers together to help people find imaging examinations, compare available options, and access medical imaging services online. The supplied homepage notes that the displayed center information is demo data.
+A platform that brings radiology centers together, helping people discover imaging examinations, compare options, book online, and access reports.
 
 **Key Features**
-- Search by examination or radiology center
-- Filter examinations and areas
-- Radiology center directory and map discovery
+- Search examinations and radiology centers
+- Filter by examination and area
+- Center directory and map discovery
 - Online booking flow
-- Access to reports and imaging records
-- Verified-center presentation
+- Reports and imaging access
 
-**Technologies Used**
-- Next.js 16, React 19, TypeScript
-- PostgreSQL, Drizzle ORM, Neon Serverless
-- TanStack Query, Zod
-- Tailwind CSS 4, Framer Motion, Lucide React
-- Vinext, Cloudflare tooling
+**Technologies Used**  
+Next.js · React · TypeScript · PostgreSQL · Drizzle ORM · TanStack Query · Zod · Tailwind CSS · Cloudflare
 
 [**Live Demo →**](https://shoaa.shoaa717.workers.dev/)
 
----
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### 3. Circuit Market — Electronics Marketplace
+### 03 · Circuit Market
+<img src="assets/projects/circuit-marketplace.webp" alt="Circuit Market website screenshot" width="100%">
 
-![Circuit Market website screenshot](assets/projects/circuit-marketplace.webp)
+**Electronics Marketplace**
 
-Circuit Market is an electronics marketplace that helps visitors discover products, browse categories, explore storefronts, and find offers from sellers.
+An electronics marketplace where visitors can discover products, browse categories, explore storefronts, and find offers from sellers.
 
 **Key Features**
-- Search across products and brands
+- Search products and brands
 - Browse electronics categories
 - Discover storefronts and sellers
 - Explore featured listings and offers
-- Favorites / wishlist entry point
-- Seller onboarding through “Start selling”
+- Favorites and seller onboarding
 
-**Technologies Used**
-- Next.js 16, React 19, TypeScript
-- PostgreSQL, Drizzle ORM
-- OpenNext, Cloudflare Workers
-- Zod, QR Code
-- Vitest for automated testing
+**Technologies Used**  
+Next.js · React · TypeScript · PostgreSQL · Drizzle ORM · OpenNext · Cloudflare Workers · Vitest
 
 [**Live Demo →**](https://circuit-marketplace.raghda191987.workers.dev/)
 
----
+</td>
+<td width="50%" valign="top">
 
-### 4. Asateer Khadraa — Print & Advertising Website
+### 04 · Asateer Khadraa
+<img src="assets/projects/asateer-khadraa.webp" alt="Asateer Khadraa website screenshot" width="100%">
 
-![Asateer Khadraa website screenshot](assets/projects/asateer-khadraa.webp)
+**Print & Advertising Website**
 
-A digital presence for Asateer Green Print & Advertising, presenting its creative and production services across Saudi Arabia. The homepage highlights visual identity, luxury printing, sign manufacturing, and outdoor signage.
+A digital presence for Asateer Green Print & Advertising, presenting creative and production services across Saudi Arabia.
 
 **Key Features**
-- Company introduction and service navigation
-- Visual identity and branding service presentation
-- Luxury printing and sign manufacturing showcase
-- Outdoor signage service presentation
-- Portfolio / work showcase entry point
-- Request-a-quote call to action
+- Company and services presentation
+- Visual identity and branding showcase
+- Luxury printing and sign manufacturing
+- Outdoor signage services
+- Portfolio showcase and quote requests
 
-**Technologies Used**
-- React 19, TypeScript
-- Vite 8
-- Tailwind CSS 4
-- Supabase
-- React Router, TanStack Query
-- Framer Motion, i18next
+**Technologies Used**  
+React · TypeScript · Vite · Tailwind CSS · Supabase · React Router · TanStack Query · Framer Motion · i18next
 
 [**Live Demo →**](https://asateer-khadraa.vercel.app/)
 
+</td>
+</tr>
+</table>
+
 ---
 
-## Technology Stack
-
-The selected projects demonstrate experience with:
+## 🧰 Technology Stack
 
 | Area | Technologies |
 |---|---|
@@ -146,27 +180,36 @@ The selected projects demonstrate experience with:
 | Backend & Data | Node.js, PostgreSQL, Drizzle ORM, Neon, Supabase |
 | State & Validation | TanStack Query, Zod |
 | Cloud & Deployment | Cloudflare Workers, OpenNext, Vinext |
-| Testing | Vitest |
-| Tools | Git, GitHub |
+| Testing & Tools | Vitest, Git, GitHub |
 
-*Project-level technology lists are based on the package manifests supplied for the four projects. A dependency in package.json indicates it is declared by the project; it does not by itself prove that every feature is used in production.*
+---
 
-## Our Mission
+<table>
+<tr>
+<td width="65%" valign="middle">
 
-To empower businesses and individuals with technology that makes a difference. We believe great software combines innovation, simplicity, performance, and reliability.
+## 🤝 Let's Build Something Great
 
-## Let's Build Something Great
+Have an idea, a project, or a collaboration in mind?  
+Let's turn your vision into reality.
 
-Have an idea or a project in mind? Let's turn your vision into reality.
+**RZ NEXA — Technology Solutions**
 
-- **GitHub:** [RZ-NEXA](https://github.com/RZ-NEXA)
-- **LinkedIn:** [RZ Software Engineer](https://www.linkedin.com/in/rz-software-engineer-96bba1454/)
+</td>
+<td width="35%" valign="middle" align="center">
+
+### Connect With Us
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RZ-NEXA)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rz-software-engineer-96bba1454/)
+
+</td>
+</tr>
+</table>
 
 <div align="center">
 
-<img src="assets/rz-nexa-logo.svg" alt="RZ NEXA logo" width="120">
-
-**RZ NEXA**  
-*Your Vision. Our Technology.*
+*Innovate · Develop · Empower*
 
 </div>
