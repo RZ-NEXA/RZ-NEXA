@@ -8,7 +8,9 @@
 **Your Vision. Our Technology.**  
 Building the Future, One Solution at a Time.
 
-[GitHub](https://github.com/RZ-NEXA) · **Innovate | Develop | Empower**
+[GitHub](https://github.com/RZ-NEXA) · [LinkedIn](https://www.linkedin.com/in/rz-software-engineer-96bba1454)
+
+**Innovate | Develop | Empower**
 
 </div>
 
@@ -16,7 +18,7 @@ Building the Future, One Solution at a Time.
 
 ## About RZ NEXA
 
-RZ NEXA transforms ideas into reliable digital solutions through modern technologies, thoughtful engineering, creative problem-solving, and a passion for innovation.
+RZ NEXA transforms ideas into reliable digital solutions through modern technologies, thoughtful engineering, creative problem-solving, and a passion for innovation. We build digital experiences that help businesses and individuals move forward with confidence.
 
 ## What We Do
 
@@ -31,26 +33,96 @@ RZ NEXA transforms ideas into reliable digital solutions through modern technolo
 
 ## Selected Projects
 
-A selection of projects built by RZ NEXA. Explore each live experience:
+Explore a selection of digital products and websites built by RZ NEXA.
 
-| Project | Overview | Live Demo |
-|---|---|---|
-| **DalilTall** | A live web project by RZ NEXA. | [Visit Website](https://www.daliltall.com/) |
-| **SHOAA — شعاع** | Medical Imaging Marketplace — a digital platform concept connecting patients, doctors, and radiology centers. | [Visit Website](https://shoaa.shoaa717.workers.dev/) |
-| **Circuit Marketplace** | A live marketplace project by RZ NEXA. | [Visit Website](https://circuit-marketplace.raghda191987.workers.dev/) |
-| **Asateer Khadraa** | A live web project by RZ NEXA. | [Visit Website](https://asateer-khadraa.vercel.app/) |
+### 1. DalilTall — Local Business & Services Directory
 
-## Our Technology Stack
+A location-focused directory that brings local activities, services, offers, and useful information together in one place. Visitors can search for an activity or place and discover relevant information more easily.
 
-<div align="center">
+**Key Features**
+- Search by activity or place name
+- Browse local activities and services
+- Add an activity to the directory
+- Dedicated sections for offers, news, and support
+- Location-oriented discovery experience
 
-| Frontend | Backend & Data | Tools |
-|:--:|:--:|:--:|
-| React · Next.js | Node.js | Git · GitHub |
-| TypeScript | Drizzle ORM | VS Code |
-| Tailwind CSS | PostgreSQL | Cloud Platforms |
+**Technologies Used**  
+Project-specific technologies have not yet been verified from the source code. They will be listed after a repository or technical stack confirmation.
 
-</div>
+[**Live Demo →**](https://www.daliltall.com/)
+
+---
+
+### 2. SHOAA — Medical Imaging Platform
+
+SHOAA is a medical imaging platform designed to bring radiology centers together and make it easier for people to find examinations, compare available options, and access imaging services online. The supplied homepage identifies the current displayed center information as demo data.
+
+**Key Features**
+- Search by examination or radiology center
+- Filter examinations and areas
+- Radiology center directory and map discovery
+- Online booking flow
+- Access to reports and imaging records
+- Verified-center presentation
+
+**Technologies Used**  
+Project-specific technologies have not yet been verified from the source code. They will be listed after a repository or technical stack confirmation.
+
+[**Live Demo →**](https://shoaa.shoaa717.workers.dev/)
+
+---
+
+### 3. Circuit Market — Electronics Marketplace
+
+Circuit Market is an electronics marketplace experience that helps visitors discover products, browse categories, explore storefronts, and find offers from sellers.
+
+**Key Features**
+- Search across products and brands
+- Browse electronics categories
+- Discover storefronts and sellers
+- Explore featured listings and offers
+- Favorites / wishlist entry point
+- Seller onboarding through “Start selling”
+
+**Technologies Used**  
+Project-specific technologies have not yet been verified from the source code. They will be listed after a repository or technical stack confirmation.
+
+[**Live Demo →**](https://circuit-marketplace.raghda191987.workers.dev/)
+
+---
+
+### 4. Asateer Khadraa — Print & Advertising Website
+
+A digital presence for Asateer Green Print & Advertising, presenting its creative and production services. The homepage highlights visual identity, luxury printing, sign manufacturing, and outdoor signage services across Saudi Arabia.
+
+**Key Features**
+- Company introduction and service navigation
+- Visual identity and branding service presentation
+- Luxury printing and sign manufacturing showcase
+- Outdoor signage service presentation
+- Portfolio / work showcase entry point
+- Request-a-quote call to action
+
+**Technologies Used**  
+Project-specific technologies have not yet been verified from the source code. They will be listed after a repository or technical stack confirmation.
+
+[**Live Demo →**](https://asateer-khadraa.vercel.app/)
+
+---
+
+## Technology Stack
+
+RZ NEXA works with modern web technologies, including:
+
+| Area | Technologies |
+|---|---|
+| Frontend | React, Next.js, TypeScript |
+| Styling | Tailwind CSS |
+| Backend | Node.js |
+| ORM & Data | Drizzle ORM, PostgreSQL |
+| Collaboration | Git, GitHub |
+
+*The table above describes the RZ NEXA technology toolkit. It does not assign a specific stack to each selected project; project-level stacks will be added once confirmed from their source code.*
 
 ## Our Mission
 
@@ -61,6 +133,7 @@ To empower businesses and individuals with technology that makes a difference. W
 Have an idea or a project in mind? Let's turn your vision into reality.
 
 - **GitHub:** [RZ-NEXA](https://github.com/RZ-NEXA)
+- **LinkedIn:** [RZ Software Engineer](https://www.linkedin.com/in/rz-software-engineer-96bba1454/)
 
 <div align="center">
 
