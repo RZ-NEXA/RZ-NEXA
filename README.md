@@ -55,15 +55,25 @@ We transform ideas into reliable digital solutions through creative engineering 
 
 ## ⭐ Featured Project
 
-### SHOAA — شعاع
+### DalilTall — El-Tel El-Kebir Guide
 
-<img src="assets/projects/shoaa.webp" alt="SHOAA medical imaging platform screenshot" width="100%">
+<img src="assets/projects/daliltall.webp" alt="DalilTall website screenshot" width="100%">
 
-**Medical Imaging Platform**
+**Local Business & Services Directory**
 
-A digital platform connecting patients, doctors, and radiology centers through a unified experience.
+DalilTall is a digital local guide designed to bring the El-Tel El-Kebir community closer to the businesses, services, and information they need. It brings local activities, service listings, offers, and news together in one easy-to-use destination.
 
-[**View Project →**](https://shoaa.shoaa717.workers.dev/)
+**Key Features**
+- Search for businesses, activities, and places
+- Discover local services and business listings
+- Browse offers, activities, and community updates
+- Submit a business or activity to the directory
+- Access useful local information in one place
+
+**Technologies Used**  
+Next.js · React · TypeScript · PostgreSQL · Drizzle ORM · Tailwind CSS · Cloudflare Workers
+
+[**Live Demo →**](https://www.daliltall.com/)
 
 </td>
 </tr>
