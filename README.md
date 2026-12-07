@@ -1,87 +1,73 @@
-# RZ NEXA
+<div align="center">
 
+<img src="assets/rz-nexa-cover.svg" alt="RZ NEXA — Technology Solutions" width="100%">
+
+# RZ NEXA
 ### TECHNOLOGY SOLUTIONS · SOFTWARE DEVELOPMENT
 
-**Building the Future, One Solution at a Time.**
+**Your Vision. Our Technology.**  
+Building the Future, One Solution at a Time.
 
-Welcome to **RZ NEXA** — a technology solutions brand focused on building modern digital experiences, scalable software, and innovative products.
+[GitHub](https://github.com/RZ-NEXA) · **Innovate | Develop | Empower**
 
-We transform ideas into reliable digital solutions through thoughtful engineering, modern technologies, and creative problem-solving.
+</div>
 
 ---
+
+## About RZ NEXA
+
+RZ NEXA transforms ideas into reliable digital solutions through modern technologies, thoughtful engineering, creative problem-solving, and a passion for innovation.
 
 ## What We Do
 
-- **Web Development** — Modern, responsive, high-performance websites and applications.
-- **Full Stack Development** — End-to-end software solutions, from frontend to backend.
-- **Custom Software** — Digital systems tailored to business needs.
-- **Mobile Applications** — User-focused mobile experiences.
-- **UI/UX Development** — Clean, intuitive, and accessible interfaces.
-- **API Development & Integration** — Secure and scalable application services.
-- **AI & Automation** — Smart workflows and technology-driven solutions.
-- **Cloud & Deployment** — Reliable application delivery and infrastructure.
-
----
+- **Web Development** — modern, responsive websites and web applications.
+- **Full-Stack Development** — end-to-end solutions across frontend and backend.
+- **Custom Software Solutions** — software tailored to real business workflows.
+- **Mobile Applications** — practical, user-focused mobile experiences.
+- **UI/UX Design** — clear, intuitive, and accessible interfaces.
+- **API Development** — integrations and application services.
+- **AI & Automation** — intelligent workflows and process automation.
+- **Cloud Solutions** — deployment and scalable digital foundations.
 
 ## Our Technology Stack
 
-### Frontend
-- React
-- Next.js
-- TypeScript
-- JavaScript
-- Tailwind CSS
-- HTML5 & CSS3
+<div align="center">
 
-### Backend & Database
-- Node.js
-- REST APIs
-- Drizzle ORM
-- SQL Databases
+| Frontend | Backend & Data | Tools |
+|:--:|:--:|:--:|
+| React · Next.js | Node.js | Git · GitHub |
+| TypeScript | Drizzle ORM | VS Code |
+| Tailwind CSS | PostgreSQL | Cloud Platforms |
 
-### Tools & Platforms
-- Git & GitHub
-- Visual Studio Code
-- Cloudflare
-- Modern Deployment Platforms
-
----
+</div>
 
 ## Featured Project
 
-### SHOAA — Medical Imaging Marketplace
+### SHOAA — شعاع
+**Medical Imaging Marketplace**
 
-A digital platform concept connecting patients, doctors, and radiology centers through a unified medical imaging experience.
+A digital platform concept designed to connect patients, doctors, and radiology centers through a unified experience.
 
-Key areas:
 - Radiology center discovery
 - Examination services and pricing
 - Booking and request management
 - Medical reports and imaging records
-- Role-based access and dashboards
-
----
 
 ## Our Mission
 
-To empower businesses and individuals with technology that makes a difference.
-
-We believe great software combines innovation, simplicity, performance, and reliability.
-
----
+To empower businesses and individuals with technology that makes a difference. We believe great software combines innovation, simplicity, performance, and reliability.
 
 ## Let's Build Something Great
 
-Have an idea, a project, or a collaboration in mind?
+Have an idea or a project in mind? Let's turn your vision into reality.
 
-**Let's turn your vision into reality.**
+- **GitHub:** [RZ-NEXA](https://github.com/RZ-NEXA)
 
-- GitHub: https://github.com/RZ-NEXA
+<div align="center">
 
----
+<img src="assets/rz-nexa-logo.svg" alt="RZ NEXA logo" width="120">
 
-<p align="center">
-  <strong>RZ NEXA</strong><br/>
-  TECHNOLOGY SOLUTIONS<br/><br/>
-  <em>Your Vision. Our Technology.</em>
-</p>
+**RZ NEXA**  
+*Your Vision. Our Technology.*
+
+</div>
