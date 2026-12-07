@@ -8,7 +8,7 @@
 **Your Vision. Our Technology.**  
 Building the Future, One Solution at a Time.
 
-[GitHub](https://github.com/RZ-NEXA) · [LinkedIn](https://www.linkedin.com/in/rz-software-engineer-96bba1454)
+[GitHub](https://github.com/RZ-NEXA) · [LinkedIn](https://www.linkedin.com/in/rz-software-engineer-96bba1454/)
 
 **Innovate | Develop | Empower**
 
@@ -33,11 +33,11 @@ RZ NEXA transforms ideas into reliable digital solutions through modern technolo
 
 ## Selected Projects
 
-Explore a selection of digital products and websites built by RZ NEXA.
+Explore selected digital products and websites built by RZ NEXA.
 
 ### 1. DalilTall — Local Business & Services Directory
 
-A location-focused directory that brings local activities, services, offers, and useful information together in one place. Visitors can search for an activity or place and discover relevant information more easily.
+A location-focused directory for El-Tel El-Kebir that brings local activities, services, offers, news, and useful information together in one place. Visitors can search for an activity or place and discover relevant information.
 
 **Key Features**
 - Search by activity or place name
@@ -46,8 +46,12 @@ A location-focused directory that brings local activities, services, offers, and
 - Dedicated sections for offers, news, and support
 - Location-oriented discovery experience
 
-**Technologies Used**  
-Project-specific technologies have not yet been verified from the source code. They will be listed after a repository or technical stack confirmation.
+**Technologies Used**
+- Next.js 16, React 19, TypeScript
+- PostgreSQL, Drizzle ORM, Neon Serverless
+- Upstash Redis
+- Tailwind CSS 4
+- OpenNext, Cloudflare Workers
 
 [**Live Demo →**](https://www.daliltall.com/)
 
@@ -55,7 +59,7 @@ Project-specific technologies have not yet been verified from the source code. T
 
 ### 2. SHOAA — Medical Imaging Platform
 
-SHOAA is a medical imaging platform designed to bring radiology centers together and make it easier for people to find examinations, compare available options, and access imaging services online. The supplied homepage identifies the current displayed center information as demo data.
+SHOAA brings radiology centers together to help people find imaging examinations, compare available options, and access medical imaging services online. The supplied homepage notes that the displayed center information is demo data.
 
 **Key Features**
 - Search by examination or radiology center
@@ -65,8 +69,12 @@ SHOAA is a medical imaging platform designed to bring radiology centers together
 - Access to reports and imaging records
 - Verified-center presentation
 
-**Technologies Used**  
-Project-specific technologies have not yet been verified from the source code. They will be listed after a repository or technical stack confirmation.
+**Technologies Used**
+- Next.js 16, React 19, TypeScript
+- PostgreSQL, Drizzle ORM, Neon Serverless
+- TanStack Query, Zod
+- Tailwind CSS 4, Framer Motion, Lucide React
+- Vinext, Cloudflare tooling
 
 [**Live Demo →**](https://shoaa.shoaa717.workers.dev/)
 
@@ -74,7 +82,7 @@ Project-specific technologies have not yet been verified from the source code. T
 
 ### 3. Circuit Market — Electronics Marketplace
 
-Circuit Market is an electronics marketplace experience that helps visitors discover products, browse categories, explore storefronts, and find offers from sellers.
+Circuit Market is an electronics marketplace that helps visitors discover products, browse categories, explore storefronts, and find offers from sellers.
 
 **Key Features**
 - Search across products and brands
@@ -84,8 +92,12 @@ Circuit Market is an electronics marketplace experience that helps visitors disc
 - Favorites / wishlist entry point
 - Seller onboarding through “Start selling”
 
-**Technologies Used**  
-Project-specific technologies have not yet been verified from the source code. They will be listed after a repository or technical stack confirmation.
+**Technologies Used**
+- Next.js 16, React 19, TypeScript
+- PostgreSQL, Drizzle ORM
+- OpenNext, Cloudflare Workers
+- Zod, QR Code
+- Vitest for automated testing
 
 [**Live Demo →**](https://circuit-marketplace.raghda191987.workers.dev/)
 
@@ -93,7 +105,7 @@ Project-specific technologies have not yet been verified from the source code. T
 
 ### 4. Asateer Khadraa — Print & Advertising Website
 
-A digital presence for Asateer Green Print & Advertising, presenting its creative and production services. The homepage highlights visual identity, luxury printing, sign manufacturing, and outdoor signage services across Saudi Arabia.
+A digital presence for Asateer Green Print & Advertising, presenting its creative and production services across Saudi Arabia. The homepage highlights visual identity, luxury printing, sign manufacturing, and outdoor signage.
 
 **Key Features**
 - Company introduction and service navigation
@@ -103,8 +115,13 @@ A digital presence for Asateer Green Print & Advertising, presenting its creativ
 - Portfolio / work showcase entry point
 - Request-a-quote call to action
 
-**Technologies Used**  
-Project-specific technologies have not yet been verified from the source code. They will be listed after a repository or technical stack confirmation.
+**Technologies Used**
+- React 19, TypeScript
+- Vite 8
+- Tailwind CSS 4
+- Supabase
+- React Router, TanStack Query
+- Framer Motion, i18next
 
 [**Live Demo →**](https://asateer-khadraa.vercel.app/)
 
@@ -112,17 +129,19 @@ Project-specific technologies have not yet been verified from the source code. T
 
 ## Technology Stack
 
-RZ NEXA works with modern web technologies, including:
+The selected projects demonstrate experience with:
 
 | Area | Technologies |
 |---|---|
-| Frontend | React, Next.js, TypeScript |
-| Styling | Tailwind CSS |
-| Backend | Node.js |
-| ORM & Data | Drizzle ORM, PostgreSQL |
-| Collaboration | Git, GitHub |
+| Frontend | React, Next.js, TypeScript, Vite |
+| Styling & UI | Tailwind CSS, Framer Motion, Lucide React |
+| Backend & Data | Node.js, PostgreSQL, Drizzle ORM, Neon, Supabase |
+| State & Validation | TanStack Query, Zod |
+| Cloud & Deployment | Cloudflare Workers, OpenNext, Vinext |
+| Testing | Vitest |
+| Tools | Git, GitHub |
 
-*The table above describes the RZ NEXA technology toolkit. It does not assign a specific stack to each selected project; project-level stacks will be added once confirmed from their source code.*
+*Project-level technology lists are based on the package manifests supplied for the four projects. A dependency in package.json indicates it is declared by the project; it does not by itself prove that every feature is used in production.*
 
 ## Our Mission
 
